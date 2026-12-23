@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Prathamesh Joshi
 
-<!--
-**joshiprathamesh1/joshiprathamesh1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🐍 Aspiring Python Developer
 
-Here are some ideas to get you started:
+I'm passionate about programming and building useful applications. Currently learning Python and improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills & Technologies
+- **Languages:** Python, HTML, CSS
+- **Framework:** Flask
+- **Libraries:** Pandas, NumPy
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 My Project
+**📚 Book Recommender System**
+- A web application that recommends books.
+- Built using Python, Flask, Pandas and NumPy.
+
+### 🌱 Currently Learning
+- Advanced Python
+- Data Structures & Algorithms
+- Web Development
+
+### 🎯 My Goal
+To become a skilled Python Developer and build real-world projects.
+
+### 📬 Connect With Me
+
+- 📧 Email: joshiprathamesh888@gmail.com
+- 💻 GitHub: [joshiprathamesh1](https://github.com/joshiprathamesh1)
+
+---
+
+⭐ *Dream Big, Code Better!* 
